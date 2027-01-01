@@ -19,7 +19,7 @@
     "@biomejs/biome": "2.6.9",
     "@happy-dom/global-registrator": "^21.0.4",
     "@nodejs-loaders/tsx": "~1.2.1",
-    "@storybook/nextjs": "~10.6.9",
+    "@storybook/nextjs": "~11.1.2",
     "@tailwindcss/postcss": "~4.3.5",
     "@testing-library/dom": "~10.4.2",
     "@testing-library/react": "~16.3.2",
@@ -27,7 +27,7 @@
     "@types/react": "~19.2.17",
     "@types/react-dom": "~19.2.3",
     "next-themes": "~0.4.6",
-    "storybook": "~10.6.9",
+    "storybook": "~11.1.2",
     "tailwindcss": "~4.3.5",
     "typescript": "~7.0.2"
   },
